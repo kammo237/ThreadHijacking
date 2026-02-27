@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ThreadHijacking/ThreadHijacking.vcxproj" Id="877a67b9-7ca7-4547-bca4-07d92616101b" />
+</Solution>
